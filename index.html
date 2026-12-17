@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>わたしのホームページ</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap');
+:root{color-scheme:light dark;--bg:#fff;--ink:#17181a;--sub:#5b5e63;--paper:#f1f1ef;--tape:#2d6be0}
+@media(prefers-color-scheme:dark){:root{--bg:#191a1c;--ink:#f1f1ee;--sub:#aeb1b6;--paper:#27292c}}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip}
+body{max-width:1000px;margin:auto;padding:clamp(28px,5vw,64px) max(5vw,20px);background:var(--bg);color:var(--ink);font:16px/1.7 'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic',Meiryo,sans-serif;overflow-x:clip;overflow-wrap:anywhere}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.2;margin:0}
+h2{font-size:24px;line-height:1.4;margin:0}
+p{margin:0;max-width:38em}
+header p{color:var(--sub);margin-top:8px}
+main{display:grid;gap:64px;margin-top:clamp(40px,6vw,64px)}
+article{display:grid;gap:14px;justify-items:start}
+.sheet{position:relative;width:100%;background:var(--paper);padding:clamp(10px,2vw,18px);box-shadow:0 8px 20px -10px #0006}
+.sheet img{display:block;width:100%;max-height:70vh;object-fit:contain}
+.sheet::before,.sheet::after{content:"";position:absolute;width:84px;height:24px;background:var(--tape);opacity:.88;top:-8px}
+.sheet::before{left:-22px;transform:rotate(-38deg)}.sheet::after{right:-22px;transform:rotate(38deg)}
+.button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:4px;background:var(--tape);color:#fff;font-weight:700;text-decoration:none}
+:focus-visible{outline:3px solid var(--tape);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>わたしのホームページ</h1>
+<p></p>
+</header>
+
+<main>
+
+<!-- ▼ 作品ここから（増やすときは「ここまで」までをコピーして下に貼る） -->
+<article>
+<div class="sheet"><img src="thumbnail.png" alt="作品のサムネイル"></div>
+<h2>作品の題名</h2>
+<p>作品の説明</p>
+<a class="button" href="work.xlsm" download>Excelファイルをダウンロード</a>
+</article>
+<!-- ▲ 作品ここまで -->
+
+</main>
+
+</body>
+</html>
